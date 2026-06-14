@@ -1,0 +1,12 @@
+[Libinput][1241][41119][E-Signal USB Gaming Mouse]
+PointerAcceleration=-0.800
+
+[Libinput][1739][52861][SYN1B8B:00 06CB:CE7D Mouse]
+PointerAcceleration=-1.000
+ScrollFactor=0.3
+
+[Libinput][1739][52861][SYN1B8B:00 06CB:CE7D Touchpad]
+Enabled=false
+
+[Mouse]
+cursorTheme=ModernXP

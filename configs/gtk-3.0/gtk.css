@@ -1,0 +1,32 @@
+/* Thunar Ana Arka Planı ve Izgaralar */
+window.thunar,
+window.thunar .view,
+window.thunar scrolledwindow,
+window.thunar paned {
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+}
+
+/* Sol Yan Menü */
+window.thunar .sidebar {
+    background-color: #050505;
+    color: #e0e0e0;
+}
+
+/* Seçili Dosya ve Klasörler */
+window.thunar treeview:selected,
+window.thunar iconview:selected,
+window.thunar .view:selected,
+window.thunar .sidebar row:selected {
+    background-color: #39FF14;
+    color: #000000;
+}
+
+/* Üst Araç Çubuğu */
+window.thunar toolbar,
+window.thunar menubar {
+    background-color: #111111;
+    border-bottom: 1px solid #39FF14;
+    color: #e0e0e0;
+}
+@import 'colors.css';

@@ -1,0 +1,177 @@
+[ColorEffects:Disabled]
+ChangeSelectionColor=
+Color=19,19,19
+ColorAmount=0.5
+ColorEffect=3
+ContrastAmount=0.5
+ContrastEffect=0
+Enable=
+IntensityAmount=0
+IntensityEffect=0
+
+[ColorEffects:Inactive]
+ChangeSelectionColor=true
+Color=9,9,9
+ColorAmount=0.4
+ColorEffect=3
+ContrastAmount=0.4
+ContrastEffect=0
+Enable=true
+IntensityAmount=-0.2
+IntensityEffect=0
+
+[Colors:Button]
+BackgroundAlternate=45,184,19
+BackgroundNormal=19,19,19
+DecorationFocus=57,255,20
+DecorationHover=57,255,20
+ForegroundActive=57,255,20
+ForegroundInactive=166,166,166
+ForegroundLink=57,255,20
+ForegroundNegative=255,180,171
+ForegroundNeutral=226,226,226
+ForegroundNormal=226,226,226
+ForegroundPositive=198,198,198
+ForegroundVisited=255,255,255
+
+[Colors:Complementary]
+BackgroundAlternate=9,9,9
+BackgroundNormal=19,19,19
+DecorationFocus=57,255,20
+DecorationHover=57,255,20
+ForegroundActive=57,255,20
+ForegroundInactive=166,166,166
+ForegroundLink=57,255,20
+ForegroundNegative=255,180,171
+ForegroundNeutral=226,226,226
+ForegroundNormal=226,226,226
+ForegroundPositive=198,198,198
+ForegroundVisited=255,255,255
+
+[Colors:Header]
+BackgroundAlternate=31,31,31
+BackgroundNormal=19,19,19
+DecorationFocus=57,255,20
+DecorationHover=57,255,20
+ForegroundActive=57,255,20
+ForegroundInactive=166,166,166
+ForegroundLink=57,255,20
+ForegroundNegative=255,180,171
+ForegroundNeutral=226,226,226
+ForegroundNormal=226,226,226
+ForegroundPositive=198,198,198
+ForegroundVisited=255,255,255
+
+[Colors:Menu]
+BackgroundAlternate=#1f1f1f
+BackgroundNormal=#131313
+DecorationFocus=#FFFFFF
+DecorationHover=#3A3A3A
+ForegroundActive=#E2E2E2
+ForegroundInactive=#a6a6a6
+ForegroundLink=#FFFFFF
+ForegroundNegative=#FFB4AB
+ForegroundNeutral=#E2E2E2
+ForegroundNormal=#E2E2E2
+ForegroundPositive=#C6C6C6
+ForegroundVisited=#FFFFFF
+
+[Colors:Selection]
+BackgroundAlternate=45,184,19
+BackgroundNormal=45,184,19
+DecorationFocus=57,255,20
+DecorationHover=57,255,20
+ForegroundActive=57,255,20
+ForegroundInactive=0,0,0
+ForegroundLink=57,255,20
+ForegroundNegative=226,226,226
+ForegroundNeutral=226,226,226
+ForegroundNormal=0,0,0
+ForegroundPositive=226,226,226
+ForegroundVisited=226,226,226
+
+[Colors:Tooltip]
+BackgroundAlternate=31,31,31
+BackgroundNormal=19,19,19
+DecorationFocus=57,255,20
+DecorationHover=57,255,20
+ForegroundActive=57,255,20
+ForegroundInactive=166,166,166
+ForegroundLink=57,255,20
+ForegroundNegative=255,180,171
+ForegroundNeutral=226,226,226
+ForegroundNormal=226,226,226
+ForegroundPositive=198,198,198
+ForegroundVisited=255,255,255
+
+[Colors:View]
+BackgroundAlternate=19,19,19
+BackgroundNormal=19,19,19
+DecorationFocus=57,255,20
+DecorationHover=57,255,20
+ForegroundActive=57,255,20
+ForegroundInactive=166,166,166
+ForegroundLink=57,255,20
+ForegroundNegative=255,180,171
+ForegroundNeutral=226,226,226
+ForegroundNormal=226,226,226
+ForegroundPositive=198,198,198
+ForegroundVisited=255,255,255
+
+[Colors:Window]
+BackgroundAlternate=31,31,31
+BackgroundNormal=19,19,19
+DecorationFocus=57,255,20
+DecorationHover=57,255,20
+ForegroundActive=57,255,20
+ForegroundInactive=166,166,166
+ForegroundLink=57,255,20
+ForegroundNegative=255,180,171
+ForegroundNeutral=226,226,226
+ForegroundNormal=226,226,226
+ForegroundPositive=198,198,198
+ForegroundVisited=255,255,255
+
+[General]
+AccentColor=57,255,20
+ColorSchemeHash=e33e6278f9dfd3cba97b5366c7231c9d847007ac
+LastUsedCustomAccentColor=57,255,20
+TerminalApplication=kitty
+TerminalService=kitty.desktop
+fixed=Adwaita Mono,11,-1,5,50,0,0,0,0,0
+font=Roboto Flex,11,-1,5,50,0,0,0,0,0
+menuFont=Roboto Flex,11,-1,5,50,0,0,0,0,0
+toolBarFont=Roboto Flex,11,-1,5,50,0,0,0,0,0
+
+[Icons]
+Theme=Windows-XP-master
+
+[KDE]
+contrast=0
+frameContrast=0.2
+widgetStyle=kvantum
+
+[KFileDialog Settings]
+Allow Expansion=false
+Automatically select filename extension=true
+Breadcrumb Navigation=true
+Decoration position=2
+Show Full Path=false
+Show Inline Previews=true
+Show Preview=false
+Show Speedbar=true
+Show hidden files=false
+Sort by=Name
+Sort directories first=true
+Sort hidden files last=false
+Sort reversed=false
+Speedbar Width=153
+View Style=DetailTree
+
+[WM]
+activeBackground=19,19,19
+activeBlend=255,255,255
+activeForeground=226,226,226
+inactiveBackground=19,19,19
+inactiveBlend=166,166,166
+inactiveForeground=166,166,166
